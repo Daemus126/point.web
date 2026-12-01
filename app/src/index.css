@@ -7,7 +7,7 @@
   --accent: #C43935;
   --accent-dark: #7e1313;
   --Headerbg: #1d1a1a;
-  --colormain: #3485c4 ;
+  --colormain: #1063a3 ;
 }
 
 
@@ -39,13 +39,24 @@ body {
   background-color: #fff;
 }
 
+
+
+
 .navbar {
   position: sticky;
   top: 0;
-    overflow: hidden;
     padding-bottom: 1rem;
-
+    justify-content: center;
 }
+
+
+@media (max-width: 500px) {
+.nav-links {
+max-width: 100%;
+overflow: auto;
+  }
+}
+
 
 .nav-links {
   list-style-type: none;
@@ -53,23 +64,21 @@ body {
   padding: 0;
   overflow: hidden;
   background-color: #fff;
-  display: flex;
   justify-content: center;
+    display: flex;
 font-weight: bold;
 
 }
 
-ul li .nav-links {
-  float: left;
-}
+
 
 
 
 .nav-links li {
-  display: block;
   color: var(--colormain);
   padding: 0.5rem 1rem;
   text-decoration: none;
+  float: none;
 }
 
 /* Change the link and background color on hover */
@@ -111,7 +120,7 @@ footer {
     padding-top: 3rem;
     padding-left: 4rem;
     padding-bottom: 1rem;
-    height: 20rem;
+    height: 100%;
     color: var(--surface);
     background-image: linear-gradient(to right,  rgb(45, 121, 207), rgba(73, 85, 255, 0.0))
     , url("./Pictures/Adult-education-class.jpg");
@@ -129,7 +138,7 @@ font-size: 20px;
   justify-content: space-between;
   align-items: end;
   gap: 1rem;
-  padding-bottom: 1rem;
+  padding: 1rem;
   border-bottom: 1px solid var(--border);
 }
 
@@ -147,7 +156,7 @@ font-size: 20px;
 
 .scrolldiv
 {
-  padding: 2rem;
+  padding: 1rem;
 }
 
  .feature-list {
@@ -278,6 +287,12 @@ font-weight: bold;
 }
 
 
+.security-button:hover{
+   background-color: var(--surface);
+  color : var(--colormain);
+}
+
+
 .pageDivideDiv{
   padding-top: 5rem;
 }
@@ -342,7 +357,10 @@ color:#004880;
 .webenrol{
      display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  padding: 5rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
   background-color: #004880;
   color: white;
 }
@@ -357,6 +375,15 @@ color:#004880;
   padding-right: 10%;
 }
 
+.webenroltexttwo{
+text-align: left;
+  padding-left: 10%;
+  padding-right: 10%;
+  color: black;
+}
+
+
+
 .seemore{
   padding: 1rem;
   background-color: var(--colormain);
@@ -366,11 +393,19 @@ color:#004880;
     border-radius: 0.25rem;
 }
 
+.seemore:hover{
+  background-color: white;
+    color:var(--colormain);
+}
+
 .webenrolfeatures{
      display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  padding: 5rem;
-  background-color: #35B4C4;
+padding-top: 5rem;
+  padding-bottom: 5rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background-color: #3592c4;
   color: white;
 }
 
@@ -423,7 +458,7 @@ justify-content: flex-start;
  
 }
 
-@media (max-width: 650px) {
+@media (max-width: 768px) {
   .section-heading {
     align-items: flex-start;
     flex-direction: column;
