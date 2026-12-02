@@ -41,20 +41,11 @@ body {
 
 
 
-
 .navbar {
   position: sticky;
   top: 0;
     padding-bottom: 1rem;
     justify-content: center;
-}
-
-
-@media (max-width: 500px) {
-.nav-links {
-max-width: 100%;
-overflow: auto;
-  }
 }
 
 
@@ -70,10 +61,6 @@ font-weight: bold;
 
 }
 
-
-
-
-
 .nav-links li {
   color: var(--colormain);
   padding: 0.5rem 1rem;
@@ -86,6 +73,39 @@ font-weight: bold;
   background-color: var(--colormain); 
   color: var(--surface);
 }
+
+
+
+/* Mobile Styles (Viewport 768px or smaller) */
+@media screen and (max-width: 650px) {
+
+ .navbar {
+  position: relative;
+ }
+  .navbar label {
+    display: block;
+    cursor: pointer;
+  }
+  .nav {
+    background-color: black;
+    text-align: center;
+    width: 100%;
+    display: none;
+  }
+    .nav-links {
+      display: block;
+      border-bottom:  1px solid var(--border);
+      margin: 0;
+    }
+#toggle:checked + .nav {
+    display: block;
+  
+  }
+  label {
+    color: red;
+  }
+}
+
 
 .site-banner {
     background-color: #fff;

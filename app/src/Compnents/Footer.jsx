@@ -10,7 +10,7 @@ function Footer() {
                 </div>
                 <div className="contact-info">
                     <h3> Contact us Via </h3>
-                <p> <strong>For Enquireies:</strong> info@Monterpoint.com </p>
+                <p> <strong>For Enquiries:</strong> info@monterpoint.com </p>
                 <p> <strong>For Sales: </strong> 	sales@monterpoint.com</p>
                 </div>
                 
