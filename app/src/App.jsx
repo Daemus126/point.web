@@ -469,7 +469,7 @@ function App() {
               <h1> Webenrol</h1>
               <h2> We are proudly launching our new webenrol system that gives you more flexibility and greater support for your learners</h2>
               <p> Our new version of webenrol goes above and beyond to bring you all the functionality you need to make your Users have a peaceful and informative
-                experince. With new personal dashboards to store course information, personal calanders and Target setting functionality, you users will have acess to
+                experience. With new personal dashboards to store course information, personal calendars and Target setting functionality, you users will have access to
                 all the information they need to support their learning.
               </p>
               <button className="seemore" onClick={ShowWebenrol}> See More </button>
@@ -615,12 +615,10 @@ function App() {
             </ul>
 
 
-
-
             <h3 >Development</h3>
-            <p className="feature-color"> We always endover to bring you a growing and improved platform that fits your needs. We take request for changes throughut the year running three devlopment cycles.
-              that are shaped by you and other councils. We run usergroup meetings and votes to shape our deployments and next steps. Recent changes include new progession measures, deeper analysis options and further work on Webenrol.
-              You input is impoptant as it is use our system and we want to make sure it is the best it can be for you.
+            <p className="feature-color"> We always endeavour to bring you a growing and improved platform that fits your needs. We take request for changes throughout the year running three development cycles.
+              that are shaped by you and other councils. We run usergroup meetings and votes to shape our deployments and next steps. Recent changes include new progression measures, deeper analysis options and further work on Webenrol.
+              You input is important as it is use our system and we want to make sure it is the best it can be for you.
             </p>
 
 
@@ -629,7 +627,7 @@ function App() {
             <h3 >Minimal IT expertise needed</h3>
             <p className="feature-color">  Anyone can use LearnerTrack, we endeavour to make LearnerTrack as user friendly as possible so that anyone is able to use our system.
               We offer free training sessions for SuperUsers, training sessions can be organised at any time and on any particular topic that
-              you need more guidnace on.
+              you need more guidance on.
             </p>
 
             <h3 >Support </h3>
@@ -637,7 +635,7 @@ function App() {
               As well as the comprehensive online, context sensitive user guide, our dedicated support team monitors incoming e-mails,
               providing a rapid response service offering on-the-spot guidance and support and tracking progress of more complex queries.
               We also provide a a live chat system where you will be matched with
-              one of our support team members to help you with your query. Along side this we host a forum to connect you with other local authorities for support, adivse and connection.
+              one of our support team members to help you with your query. Along side this we host a forum to connect you with other local authorities for support, advise and connection.
             </p>
 
             <p className="feature-color"><strong>Training World</strong> Complete replication of your entire system for Training purposes.
@@ -647,7 +645,6 @@ function App() {
             </p>
 
           </div>
-
 
 
           <div className="service-section" id='scrollService'>
